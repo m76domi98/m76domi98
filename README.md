@@ -25,6 +25,9 @@ I'm a Computer Engineering student at the University of Waterloo who splits time
 - always painting, making pottery, or trying any sort of hands-on art!
 - purple!
 
+## my website 
+🌐 [michelledominic.dev](https://michelledominic.dev)
+
 ## my tech stack
 **Languages:** 💜
 
