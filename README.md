@@ -15,7 +15,7 @@ Computer Engineering at the **University of Waterloo**, building across embedded
 #### Currently Building
 * **[INT4-GEMV-Accelerator](https://github.com/m76domi98/INT4-GEMV-Accelerator)** — RTL accelerator for single-token LLM decode INT4 matrix-vector multiplication
 * **[UWASIC](https://github.com/UW-ASIC)** — RTL design for a 10 Gbps Ethernet packet parser and hardware ray tracer
-* **[git-stl](https://github.com/m76domi98/git-stl)** — Geometry-aware version control and visual diffing for 3D mesh files
+* **[Tessera](https://github.com/m76domi98/tessera)** — Geometry-aware version control and visual diffing for 3D mesh files
 * **[hand.shake](https://github.com/m76domi98/hand.shake)** — AI-assisted wearable grip glove that detects intent and supplements missing grip force
 
 ---
