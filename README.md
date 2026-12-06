@@ -6,27 +6,19 @@
 
 </div>
 
-## a little about me
+### Hi, I'm Michelle 👋
 
-I'm a Computer Engineering student at the University of Waterloo who splits time between embedded systems, full-stack apps, and machine learning depending on my mood. I'm a big fan of building things I can touch, like FPGAs, PCBs, and wearable hardware. But of course, software & design still has a special place in my heart.
+Computer Engineering at the **University of Waterloo**, building across embedded systems, digital hardware, and full-stack software—from RTL accelerators and FPGAs to wearable devices.
 
-**what I'm building right now:**
+---
 
-- **INT4 GEMV Accelerator** — RTL for LLM decode-time INT4 matrix-vector math
-- RTL for a 10 Gbps Ethernet packet parser & ray tracer at **UWASIC**
-- **MeshGit** — geometry-aware version control for 3D mesh files
-- **hand.shake** — an AI grip-assist wearable glove
+#### Currently Building
+* **[INT4-GEMV-Accelerator](https://github.com/m76domi98/INT4-GEMV-Accelerator)** — RTL accelerator for single-token LLM decode INT4 matrix-vector multiplication
+* **[UWASIC](https://github.com/UW-ASIC)** — RTL design for a 10 Gbps Ethernet packet parser and hardware ray tracer
+* **[git-stl](https://github.com/m76domi98/git-stl)** — Geometry-aware version control and visual diffing for 3D mesh files
+* **[hand.shake](https://github.com/m76domi98/hand.shake)** — AI-assisted wearable grip glove that detects intent and supplements missing grip force
 
-**outside of code:**
-
-- I love taking photos, especially .5s!
-- I trained in Bharatanatyam (classical Indian dance) for 10 years
-- love to lift @ the gym
-- always painting, making pottery, or trying any sort of hands-on art!
-- purple!
-
-## my website 
-🌐 [michelledominic.dev](https://michelledominic.dev)
+---
 
 ## my tech stack
 **Languages:** 💜
@@ -70,6 +62,16 @@ I'm a Computer Engineering student at the University of Waterloo who splits time
 ![MongoDB](https://img.shields.io/badge/MongoDB-FFB6C1?style=for-the-badge&logo=mongodb&logoColor=6b2d5c)
 ![Supabase](https://img.shields.io/badge/Supabase-C8A2FF?style=for-the-badge&logo=supabase&logoColor=6b2d5c)
 ![Power BI](https://img.shields.io/badge/Power%20BI-FF9EC4?style=for-the-badge)
+
+---
+
+#### Outside of Code
+
+10 years of Bharatanatyam · lifting · pottery & painting 
+
+🌐 [michelledominic.dev](https://michelledominic.dev)
+
+---
 
 ## GitHub contributions
 
